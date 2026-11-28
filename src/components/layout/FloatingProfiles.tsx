@@ -1,9 +1,27 @@
+"use client";
+
 import Image from "next/image";
 import ChatWidget from "@/components/ui/ChatWidget";
+import { useEffect, useState } from "react";
 
 export default function FloatingProfiles() {
+  const [footerVisible, setFooterVisible] = useState(false);
+
+  useEffect(() => {
+    const footer = document.querySelector(".site-footer");
+    if (!footer) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => setFooterVisible(entry.isIntersecting),
+      { threshold: 0 },
+    );
+
+    observer.observe(footer);
+    return () => observer.disconnect();
+  }, []);
+
   return (
-    <div className="social-float" aria-label="Professional profiles">
+    <div className={`social-float${footerVisible ? " footer-visible" : ""}`} aria-label="Professional profiles">
       <a href="https://www.linkedin.com/in/haris-hamid-b-3625121a3/" target="_blank" rel="noreferrer" aria-label="LinkedIn profile">
         <Image src="/images/linkedin-logo.png" alt="" width={768} height={768} />
       </a>

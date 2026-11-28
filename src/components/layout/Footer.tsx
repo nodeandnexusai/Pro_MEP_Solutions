@@ -61,9 +61,9 @@ const quickLinks = [
 export default function Footer() {
   return (
     <footer className="site-footer relative overflow-hidden">
-      <div className="container-wide relative z-10 grid gap-8 py-10 sm:grid-cols-2 md:grid-cols-[1.05fr_1.2fr_1.15fr_1.05fr_.8fr] md:gap-6">
+      <div className="container-wide footer-layout relative z-10">
         <div className="footer-contact">
-          <Link href="/" aria-label="Pro MEP Solution home" className="mb-4 block w-fit">
+          <Link href="/" aria-label="Pro MEP Solution home" className="footer-brand block w-fit">
             <Image
               src="/images/pro-mep-logo.png"
               alt="Pro MEP Solution"
@@ -73,13 +73,12 @@ export default function Footer() {
             />
           </Link>
           <h3 className="footer-title-pill">
-            <span className="footer-title-icon" aria-hidden="true">i</span>
             CONTACT INFO
           </h3>
           <div className="footer-contact-links">
-            <a href="mailto:info@promepsolution.com"><span aria-hidden="true">✉</span>info@promepsolution.com</a>
-            <p><span aria-hidden="true">⌖</span>80 Broad Street, 5th Floor<br />New York, NY 10004</p>
-            <a href="tel:+17185543366"><span aria-hidden="true">☎</span>(718) 554-3366</a>
+            <a href="mailto:info@promepsolution.com"><span className="footer-contact-icon" aria-hidden="true">✉</span>info@promepsolution.com</a>
+            <p><span className="footer-contact-icon" aria-hidden="true">⌖</span><span className="footer-address">80 Broad Street, 5th Floor<br />New York, NY 10004</span></p>
+            <a href="tel:+17185543366"><span className="footer-contact-icon" aria-hidden="true">☎</span>(718) 554-3366</a>
           </div>
         </div>
 
@@ -102,7 +101,7 @@ export default function Footer() {
           </div>
         </div>
       </div>
-      <div className="relative z-10 border-t border-brand-burgundy/20 py-5 text-center text-xs text-slate-600">
+      <div className="footer-copyright relative z-10 border-t border-brand-burgundy/20 py-5 text-center text-xs text-slate-600">
         © {new Date().getFullYear()} Pro MEP Solution. All rights reserved.
       </div>
     </footer>
