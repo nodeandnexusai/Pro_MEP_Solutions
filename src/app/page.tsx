@@ -19,10 +19,75 @@ function ServiceIcon({ type }: { type: number }) {
 
 export default function Home() {
   return <main className="home-page">
-    <section className="home-hero relative overflow-hidden bg-brand-cream"><div className="hero-blueprint" aria-hidden="true" /><div className="container-wide relative h-full"><button className="hero-arrow hero-arrow-left" aria-label="Previous slide">‹</button><div className="hero-copy"><h1 className="max-w-2xl text-[35px] leading-[1.15] text-brand-burgundy">MEP Design <span className="text-black">|</span> Cost Estimation <span className="text-black">|</span> CAD Drafting</h1><p className="mt-5 max-w-xl text-lg leading-7 text-brand-burgundy">From initial engineering design to detailed quantity takeoffs and construction documentation, we provide reliable solutions that help contractors, architects, developers, and engineering firms deliver projects with confidence.</p><div className="hero-services"><strong>Our Services:</strong><span>Mechanical, Electrical &amp; Plumbing (MEP) Design</span><span>Construction Cost Estimation &amp; Quantity Takeoffs</span><span>Professional AutoCAD Drafting &amp; Shop Drawings</span></div><div className="hero-actions"><Link href="/contact" className="hero-primary-button">GET A FREE QUOTE →</Link><Link href="/services" className="hero-secondary-button">EXPLORE OUR SERVICES →</Link></div></div><Image src="/images/ibs-event.webp" alt="MEP design and construction documentation" width={1536} height={768} priority className="hero-art" /><button className="hero-arrow hero-arrow-right" aria-label="Next slide">›</button></div></section>
+    <section className="home-hero relative overflow-hidden bg-brand-cream">
+      <div className="hero-blueprint" aria-hidden="true" />
+      <div className="container-wide relative h-full">
+        <button className="hero-arrow hero-arrow-left" aria-label="Previous slide">‹</button>
+        <div className="hero-copy">
+          <h1 className="max-w-2xl text-[35px] leading-[1.15] text-brand-burgundy">
+            MEP Design <span className="text-black">|</span> Cost Estimation{" "}
+            <span className="text-black">|</span> CAD Drafting
+          </h1>
+          <p className="mt-5 max-w-xl text-lg leading-7 text-brand-burgundy">
+            From initial engineering design to detailed quantity takeoffs and
+            construction documentation, we provide reliable solutions that help
+            contractors, architects, developers, and engineering firms deliver
+            projects with confidence.
+          </p>
+          <div className="hero-services">
+            <strong>Our Services:</strong>
+            <span>Mechanical, Electrical &amp; Plumbing (MEP) Design</span>
+            <span>Construction Cost Estimation &amp; Quantity Takeoffs</span>
+            <span>Professional AutoCAD Drafting &amp; Shop Drawings</span>
+          </div>
+          <div className="hero-actions">
+            <Link href="/contact" className="hero-primary-button">
+              GET A FREE QUOTE →
+            </Link>
+            <Link href="/services" className="hero-secondary-button">
+              EXPLORE OUR SERVICES →
+            </Link>
+          </div>
+        </div>
+        <div
+          className="hero-collage"
+          role="img"
+          aria-label="Portfolio collage of commercial MEP drawings, residential plans, and quantity takeoff work"
+        >
+          <div className="hero-collage-panel hero-collage-featured">
+            <Image
+              src="/images/commercial-mep-drawings.jpg"
+              alt=""
+              fill
+              sizes="(max-width: 767px) 55vw, (max-width: 1279px) 30vw, 32vw"
+              priority
+            />
+          </div>
+          <div className="hero-collage-panel">
+            <Image
+              src="/images/residential-mep-drawings.jpg"
+              alt=""
+              fill
+              sizes="(max-width: 767px) 45vw, (max-width: 1279px) 24vw, 25vw"
+              priority
+            />
+          </div>
+          <div className="hero-collage-panel">
+            <Image
+              src="/images/quantity-takeoff-estimation.jpg"
+              alt=""
+              fill
+              sizes="(max-width: 767px) 45vw, (max-width: 1279px) 24vw, 25vw"
+              priority
+            />
+          </div>
+        </div>
+        <button className="hero-arrow hero-arrow-right" aria-label="Next slide">›</button>
+      </div>
+    </section>
     <section className="google-reviews relative bg-white py-12 md:py-14"><div className="container-wide"><h2 className="google-reviews-title text-center"><span>Our Fiverr </span><em>Reviews</em></h2><div className="google-rating"><span className="fiverr-wordmark">fiverr</span><b className="rating-number">5.0</b><span className="rating-stars">★★★★★</span><b>10 reviews</b></div><div className="review-carousel"><button className="review-arrow review-arrow-left" aria-label="Previous reviews">‹</button>{[["Ida_shi","Vietnam","🇻🇳","3 months ago","I","Exceptional team with an incredibly fast turnaround and outstanding attention to detail. They prepared the structural load calculations for our project efficiently and professionally. Haris was highly responsive, clearly explained the entire process, and delivered the completed work even sooner than we expected.","review-avatar-gold"],["yasirshah307","United Kingdom","🇬🇧","2 years ago","Y","5 Stars Great experience working with this designer! Clear communication, excellent understanding of my requirements, and timely delivery. The design was safe, compliant, and perfectly tailored to my needs. Highly recommend!","review-avatar-tan"],["mmhitchcock","United Kingdom","🇬🇧","3 years ago","M","Used this seller before and his work is perfect every time. Super quick and 100% accurate on first attempts - we never needed amendments. Thanks again! Great work!","review-avatar-blue"],["rivo berlin","Germany","🇩🇪","4 years ago","R","Schnell und zuverlässig, es wurde genau das umgesetzt, was wir brauchten und wir werden auf jeden Fall auf Haris Hamid zurückkommen, wenn wir wieder Hilfe bei einem Projekt brauchen.","review-avatar-navy"],["jb_cafelliah","United States","🇺🇸","4 years ago","J","Haris really outdid himself with service and speed. My plans were done with the quickness. Would recommend 1000%. Will definitely be utilizing his service when I need electrical drawings in the future.","review-avatar-tan"],["lumaxled2018","United Kingdom","🇬🇧","5 years ago","L","Very good, fast response and got what I wanted from him, quick, which is always good for my type of work.","review-avatar-blue"],["willporteous","Australia","🇦🇺","6 years ago","W","Provided Haris a dwg file and pdf mark ups of the works completed on the fire services. Haris asked good questions to quickly resolve any issues we discovered. Works completed to a high level and in a timely manner.","review-avatar-gold"],["markrandryreid","United States","🇺🇸","6 years ago","M","Quick, professional and efficient. Will use for all future projects.","review-avatar-navy"],["willporteous","Australia","🇦🇺","6 years ago","W","Haris was clear on his requirements and delivered as per our discussions and my changes.","review-avatar-gold"],["johanng","Australia","🇦🇺","6 years ago","J","Great job again! You knew the urgency of the work and stayed online until it was finished....7 hours later. Really appreciate it!","review-avatar-blue"]].map(([name,country,flag,date,initial,text,avatar], index) => <article className="review-card" key={`${name}-${index}`}><div className={`review-avatar ${avatar}`}>{initial}</div><div className="review-card-top"><div><h3>{name}</h3><span className="review-country">{flag} {country}</span><time>{date}</time></div><span className="fiverr-mark">f</span></div><div className="review-stars">★★★★★ <span>5</span></div><p>{text}</p></article>)}<button className="review-arrow review-arrow-right" aria-label="Next reviews">›</button></div><p className="review-summary">Fiverr rating: <b>5.0</b> of 5, based on <u><b>10 reviews</b></u></p></div></section>
     <ServicesShowcase placement="home" />
-    <section className="why-choose"><div className="container-wide why-choose-layout"><div className="why-choose-copy"><h2>Why Choose Pro MEP Solutions for Your MEP Design &amp; Cost Estimation Needs?</h2><p>We deliver reliable, accurate, and cost-effective engineering solutions for residential and commercial construction projects. Our expertise spans Electrical, Mechanical, Plumbing, MEP Coordination, CAD Drafting, and Construction Quantity Takeoffs.</p><p>With a detail-oriented approach and a commitment to quality, we help contractors, architects, and developers streamline project planning, meet technical requirements, and achieve successful project outcomes.</p><Link href="/contact" className="why-choose-button">CONTACT US</Link></div><div className="why-choose-grid"><p className="why-panel why-panel-dark">Our engineering team provides comprehensive MEP design, CAD drafting, and construction estimation services for residential and commercial projects.</p><Image src="/images/Professional-Construction-Cost-Estimators-9.webp" alt="Construction professionals reviewing plans" width={600} height={300} className="why-image" /><Image src="/images/Engineer-and-Contractor-Collaborating-on-Construction-Estimate.webp" alt="Estimators collaborating on construction plans" width={600} height={300} className="why-image" /><p className="why-panel why-panel-light">Our professional estimators provide construction estimating services in USA, which are ideal for busy contractors. Our construction estimation assists you with project planning and management.</p><p className="why-panel why-panel-dark">Our detailed quantity takeoffs and cost estimates provide organized material quantities, BOQs, labor and material pricing, and project budgeting support.</p></div></div></section>
+    <section className="why-choose"><div className="container-wide why-choose-layout"><div className="why-choose-copy"><h2>Why Choose Pro MEP Solutions for Your MEP Design &amp; Cost Estimation Needs?</h2><p>We deliver reliable, accurate, and cost-effective engineering solutions for residential and commercial construction projects. Our expertise spans Electrical, Mechanical, Plumbing, MEP Coordination, CAD Drafting, and Construction Quantity Takeoffs.</p><p>With a detail-oriented approach and a commitment to quality, we help contractors, architects, and developers streamline project planning, meet technical requirements, and achieve successful project outcomes.</p><Link href="/contact" className="why-choose-button">CONTACT US</Link></div><div className="why-choose-grid"><p className="why-panel why-panel-dark">Our engineering team provides comprehensive MEP design, CAD drafting, and construction estimation services for residential and commercial projects.</p><Image src="/images/residential-mep-drawings.jpg" alt="Residential MEP drawing plans" width={600} height={300} className="why-image" /><Image src="/images/quantity-takeoff-estimation.jpg" alt="Construction quantity takeoff and estimation work" width={600} height={300} className="why-image" /><p className="why-panel why-panel-light">Our professional estimators provide construction estimating services in USA, which are ideal for busy contractors. Our construction estimation assists you with project planning and management.</p><p className="why-panel why-panel-dark">Our detailed quantity takeoffs and cost estimates provide organized material quantities, BOQs, labor and material pricing, and project budgeting support.</p></div></div></section>
     <section className="container-wide py-20"><h2 className="text-center text-4xl">Complete Engineering &amp; Construction Solutions</h2><p className="mt-4 text-center text-lg font-semibold text-brand-burgundy">MEP Design | Cost Estimation | CAD Drafting</p><p className="mx-auto mt-6 max-w-4xl text-center text-slate-600">We provide accurate MEP designs, detailed quantity takeoffs, construction cost estimates, and professional CAD drafting services for contractors, architects, builders, and developers across the USA.</p><ul className="mx-auto mt-8 grid max-w-4xl list-inside list-disc gap-x-8 gap-y-3 text-slate-700 sm:grid-cols-2"><li>MEP Design &amp; Engineering</li><li>Quantity Takeoffs</li><li>BOQs &amp; Material Takeoffs</li><li>Construction Cost Estimation</li></ul></section>
     <section className="process-section"><div className="container-wide"><div className="process-graphic"><Image src="/images/work-process.png" alt="Our seven-step workflow from project inquiry and technical assessment through delivery and support" width={1152} height={768} /></div></div></section>
     <section className="bg-brand-ink py-20 text-white"><div className="container-wide grid gap-12 md:grid-cols-2 md:items-center"><Image src="/images/ibs-event.webp" alt="Pro MEP Solution at IBS 2025" width={737} height={955} className="h-[430px] w-full rounded-br-[90px] rounded-tl-[90px] object-cover" /><div><h2 className="text-4xl">Throwback to IBS 2025 | Where Ideas Became Reality</h2><p className="mt-6 text-slate-300">At IBS 2025, we didn’t just launch Pro MEP Solution — we introduced a smarter way to build. Pro MEP Solution is an innovative solution that changes how people build.</p><Link href="/contact" className="mt-8 inline-block bg-brand-gold px-7 py-4 text-sm font-bold text-brand-ink">CONTACT US →</Link></div></div></section>

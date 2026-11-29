@@ -4,8 +4,8 @@ import Link from "next/link";
 const serviceCards = [
   {
     title: "MEP Design & Engineering",
-    image: "/images/Construction-Estimating-Services-2.webp",
-    imageAlt: "Construction professionals coordinating building systems",
+    image: "/images/commercial-mep-drawings.jpg",
+    imageAlt: "Commercial MEP construction drawings",
     icon: "⚙",
     description:
       "Mechanical, Electrical & Plumbing design for residential, commercial, and industrial projects.",
@@ -14,8 +14,8 @@ const serviceCards = [
   },
   {
     title: "Cost Estimation & Quantity Takeoffs",
-    image: "/images/Professional-Construction-Cost-Estimators-9.webp",
-    imageAlt: "Contractors reviewing construction drawings and estimates",
+    image: "/images/quantity-takeoff-estimation.jpg",
+    imageAlt: "Construction quantity takeoff and estimation work",
     icon: "▦",
     description:
       "Accurate quantity takeoffs and detailed cost estimates to plan your project with confidence.",
@@ -24,9 +24,8 @@ const serviceCards = [
   },
   {
     title: "CAD Drafting & Documentation",
-    image:
-      "/images/Engineer-and-Contractor-Collaborating-on-Construction-Estimate.webp",
-    imageAlt: "Engineers coordinating construction drawings",
+    image: "/images/cad-drafting-workstation.jpg",
+    imageAlt: "CAD drafting workstation displaying building drawings",
     icon: "⌖",
     description:
       "High-quality 2D/3D drawings with construction documentation.",

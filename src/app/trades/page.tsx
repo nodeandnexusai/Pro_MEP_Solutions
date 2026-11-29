@@ -8,8 +8,8 @@ const sampleWorkSections = [
     title: "Commercial MEP Design Work",
     description:
       "Explore the key drawing and coordination deliverables used to plan commercial mechanical, electrical, and plumbing systems.",
-    image: "Construction-Estimating-Services-2.webp",
-    imageAlt: "Construction professionals reviewing project information",
+    image: "commercial-mep-drawings.jpg",
+    imageAlt: "Commercial MEP construction drawings",
     pdf: "/samples/commercial-mep-drawings-r05.pdf",
     pdfLabel: "View drawing set (PDF)",
     deliverables: [
@@ -23,8 +23,8 @@ const sampleWorkSections = [
     title: "Residential MEP Design Work",
     description:
       "Residential design documentation organized around the building layout, system requirements, and clear trade coordination.",
-    image: "Residential-Commercial-Construction-Estimating-8.webp",
-    imageAlt: "Residential construction site and project team",
+    image: "residential-mep-drawings.jpg",
+    imageAlt: "Residential MEP drawing plans",
     pdf: "/samples/residential-mep-drawings.pdf",
     pdfLabel: "View drawing set (PDF)",
     deliverables: [
@@ -38,8 +38,8 @@ const sampleWorkSections = [
     title: "Quantity Takeoff & Estimation Work",
     description:
       "Structured quantity takeoffs and cost estimates help teams review material requirements and plan project budgets.",
-    image: "Engineer-and-Contractor-Collaborating-on-Construction-Estimate.webp",
-    imageAlt: "Engineer and contractor reviewing construction plans",
+    image: "quantity-takeoff-estimation.jpg",
+    imageAlt: "Construction quantity takeoff and estimation work",
     pdf: "/samples/barber-shop-quantity-takeoff-estimate.pdf",
     pdfLabel: "View estimate (PDF)",
     deliverables: [
