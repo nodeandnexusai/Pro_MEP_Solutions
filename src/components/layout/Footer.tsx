@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { ProfileLinks } from "@/components/layout/FloatingProfiles";
 
 const contractorLinks = [
   ["Commercial MEP Design & Estimating", "/services"],
@@ -67,8 +68,8 @@ export default function Footer() {
             <Image
               src="/images/pro-mep-logo.png"
               alt="Pro MEP Solution"
-              width={190}
-              height={124}
+              width={1024}
+              height={667}
               className="footer-logo"
             />
           </Link>
@@ -100,6 +101,9 @@ export default function Footer() {
             ))}
           </div>
         </div>
+      </div>
+      <div className="footer-social-links" aria-label="Professional profiles">
+        <ProfileLinks />
       </div>
       <div className="footer-copyright relative z-10 border-t border-brand-burgundy/20 py-5 text-center text-xs text-slate-600">
         © {new Date().getFullYear()} Pro MEP Solution. All rights reserved.

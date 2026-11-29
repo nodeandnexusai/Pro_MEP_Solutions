@@ -1,6 +1,100 @@
 import Image from "next/image";
 import PageHero from "@/components/layout/PageHero";
 import CTA from "@/components/sections/CTA";
-import { trades } from "@/lib/site";
-export const metadata = { title: "Our Trades" };
-export default function Trades() { return <main><PageHero title="Every trade. One trusted team." intro="We cater to every aspect of a perfect estimate, from concrete and masonry to electrical, mechanical, and finishes." /><section className="container-wide grid gap-6 py-24 sm:grid-cols-2 lg:grid-cols-3">{trades.map(([title, image]) => <article key={title} className="group relative overflow-hidden bg-brand-ink"><Image src={`/images/${image}`} alt={title} width={600} height={450} className="h-72 w-full object-cover opacity-80 transition duration-500 group-hover:scale-105 group-hover:opacity-60" /><div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-brand-ink p-7 pt-20"><h2 className="text-2xl text-white">{title}</h2><p className="mt-2 text-sm text-slate-300">Accurate takeoffs and estimates</p></div></article>)}</section><CTA /></main> }
+
+const sampleWorkSections = [
+  {
+    number: "01",
+    title: "Commercial MEP Design Work",
+    description:
+      "Explore the key drawing and coordination deliverables used to plan commercial mechanical, electrical, and plumbing systems.",
+    image: "Construction-Estimating-Services-2.webp",
+    imageAlt: "Construction professionals reviewing project information",
+    pdf: "/samples/commercial-mep-drawings-r05.pdf",
+    pdfLabel: "View drawing set (PDF)",
+    deliverables: [
+      "HVAC layouts and equipment schedules",
+      "Lighting and power plans",
+      "Plumbing layouts and riser diagrams",
+    ],
+  },
+  {
+    number: "02",
+    title: "Residential MEP Design Work",
+    description:
+      "Residential design documentation organized around the building layout, system requirements, and clear trade coordination.",
+    image: "Residential-Commercial-Construction-Estimating-8.webp",
+    imageAlt: "Residential construction site and project team",
+    pdf: "/samples/residential-mep-drawings.pdf",
+    pdfLabel: "View drawing set (PDF)",
+    deliverables: [
+      "Residential HVAC layouts",
+      "Electrical lighting and power plans",
+      "Plumbing fixture and piping layouts",
+    ],
+  },
+  {
+    number: "03",
+    title: "Quantity Takeoff & Estimation Work",
+    description:
+      "Structured quantity takeoffs and cost estimates help teams review material requirements and plan project budgets.",
+    image: "Engineer-and-Contractor-Collaborating-on-Construction-Estimate.webp",
+    imageAlt: "Engineer and contractor reviewing construction plans",
+    pdf: "/samples/barber-shop-quantity-takeoff-estimate.pdf",
+    pdfLabel: "View estimate (PDF)",
+    deliverables: [
+      "Trade-by-trade quantity takeoffs",
+      "Material and labor breakdowns",
+      "Detailed construction cost estimates",
+    ],
+  },
+];
+
+export const metadata = { title: "Sample Work" };
+
+export default function Trades() {
+  return (
+    <main>
+      <PageHero
+        title="Sample Work"
+        intro="Browse our engineering design, drafting, quantity takeoff, and cost estimation work."
+      />
+      <div className="sample-work-list">
+        {sampleWorkSections.map((section, index) => (
+          <section className="container-wide sample-work-section" key={section.number}>
+            <article className={`sample-work-card${index % 2 ? " sample-work-card-reverse" : ""}`}>
+              <div className="sample-work-image">
+                <Image
+                  src={`/images/${section.image}`}
+                  alt={section.imageAlt}
+                  fill
+                  sizes="(max-width: 767px) 100vw, 50vw"
+                />
+              </div>
+              <div className="sample-work-content">
+                <span className="sample-work-number">{section.number}</span>
+                <p className="sample-work-kicker">Pro MEP Solution · Sample Work</p>
+                <h2>{section.title}</h2>
+                <p className="sample-work-description">{section.description}</p>
+                <ul>
+                  {section.deliverables.map((deliverable) => (
+                    <li key={deliverable}>{deliverable}</li>
+                  ))}
+                </ul>
+                <a
+                  className="sample-work-pdf"
+                  href={section.pdf}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {section.pdfLabel}
+                </a>
+              </div>
+            </article>
+          </section>
+        ))}
+      </div>
+      <CTA />
+    </main>
+  );
+}

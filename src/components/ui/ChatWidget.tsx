@@ -54,7 +54,7 @@ export default function ChatWidget() {
       {open && (
         <section className="chat-panel" aria-label="Pro MEP Assistant">
           <div className="chat-panel-header">
-            <Image src="/images/pro-mep-logo.png" alt="" width={354} height={445} />
+            <Image src="/images/pro-mep-logo.png" alt="" width={1024} height={667} />
             <strong>PRO MEP Assistant</strong>
           </div>
           <div className="chat-panel-messages" aria-live="polite">
