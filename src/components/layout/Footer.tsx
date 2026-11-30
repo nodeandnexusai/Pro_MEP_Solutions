@@ -56,6 +56,7 @@ const quickLinks = [
   ["ⓘ", "About Us", "/about"],
   ["⚙", "Services", "/services"],
   ["▰", "Our Projects", "/trades"],
+  ["?", "FAQs", "/faqs"],
   ["✉", "Contact Us", "/contact"],
 ];
 

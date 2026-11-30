@@ -358,6 +358,10 @@ address, a, p { overflow-wrap: anywhere; }
 
 .announcement-bar { position: relative; z-index: 60; padding: 9px 20px; background: var(--burgundy); color: #fff; font-size: 13px; font-weight: 500; text-align: center; }
 html[data-show-reviews="false"] .google-reviews, html[data-show-trades="false"] .home-trades, html[data-show-services="false"] .services-overview { display: none; }
+.faq-list summary { list-style: none; }
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary::after { flex: 0 0 auto; margin-left: 20px; color: #e1ab4e; content: "+"; font-size: 24px; line-height: 1; }
+.faq-list details[open] > summary::after { content: "−"; }
 .admin-page { min-height: 100vh; padding: 128px 20px 80px; background: #f7f5f2; color: var(--ink); }
 .admin-shell { width: min(1050px, 100%); margin: 0 auto; }
 .admin-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 24px; margin-bottom: 32px; }

@@ -3,6 +3,7 @@ export const navItems = [
   { label: "About Us", href: "/about-us" },
   { label: "Services", href: "/services", children: ["Our Services", "MEP Design", "Cost Estimation", "CAD Drafting Solution"] },
   { label: "Sample Work", href: "/trades" },
+  { label: "FAQs", href: "/faqs" },
   { label: "Contact Us", href: "/contact-us" }
 ];
 

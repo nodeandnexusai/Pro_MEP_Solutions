@@ -30,7 +30,7 @@ npm install
 npm run dev
 ```
 
-Open `http://localhost:3000`. The routes are `/`, `/about`, `/services`, `/trades`, and `/contact`.
+Open `http://localhost:3000`. The routes are `/`, `/about`, `/services`, `/trades`, `/faqs`, and `/contact`.
 
 ## Local admin control panel
 
