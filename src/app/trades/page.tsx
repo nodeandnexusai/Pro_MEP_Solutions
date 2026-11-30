@@ -68,7 +68,7 @@ export default function Trades() {
                   src={`/images/${section.image}`}
                   alt={section.imageAlt}
                   fill
-                  sizes="(max-width: 767px) 100vw, 50vw"
+                  sizes="(max-width: 767px) calc(100vw - 32px), 590px"
                 />
               </div>
               <div className="sample-work-content">

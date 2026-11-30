@@ -85,6 +85,7 @@ export default function ServicesShowcase({
                   alt={service.imageAlt}
                   width={640}
                   height={360}
+                  sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) calc((100vw - 54px) / 2), 250px"
                 />
               </Link>
               <div className="service-showcase-icon" aria-hidden="true">

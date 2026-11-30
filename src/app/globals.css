@@ -72,7 +72,7 @@ address, a, p { overflow-wrap: anywhere; }
 .brand-wordmark strong { color: #172033; font-size: 14px; letter-spacing: .22em; line-height: 1.6; }
 .site-logo { display: block; height: 82px; width: 126px; object-fit: contain; }
 .footer-logo { display: block; height: auto; width: 178px; object-fit: contain; }
-.site-footer { background-color: #eaf3fb; background-image: url("/images/footer-background.jpg"); background-position: center; background-size: cover; color: var(--ink); }
+.site-footer { background-color: #eaf3fb; background-image: url("/images/footer-background-optimized.webp"); background-position: center; background-size: cover; color: var(--ink); }
 .site-footer::before { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(255,255,255,.48) 0%, rgba(245,249,255,.68) 68%, rgba(8,35,62,.82) 82%, rgba(8,35,62,.82) 100%); content: ""; }
 .site-footer a { transition: color .2s ease; }
 .site-footer a:hover { color: var(--burgundy); }
@@ -122,7 +122,7 @@ address, a, p { overflow-wrap: anywhere; }
 .services-page > section { min-height: 0 !important; }
 .services-showcase { position: relative; isolation: isolate; overflow: hidden; padding-top: 116px; background: #f7f9fc; }
 .services-showcase-home { padding-top: 48px; }
-.services-showcase::before { position: absolute; inset: 0; z-index: -1; background-image: linear-gradient(rgba(248,250,253,.91), rgba(248,250,253,.91)), url("/images/footer-background.jpg"); background-position: center; background-size: cover; content: ""; }
+.services-showcase::before { position: absolute; inset: 0; z-index: -1; background-image: linear-gradient(rgba(248,250,253,.91), rgba(248,250,253,.91)), url("/images/footer-background-optimized.webp"); background-position: center; background-size: cover; content: ""; }
 .services-showcase-header { margin: 0 auto 30px; text-align: center; }
 .services-showcase-header .eyebrow { margin: 0 0 8px; color: var(--burgundy); font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
 .services-showcase-header h1, .services-showcase-header h2 { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 0; color: var(--ink); font-size: clamp(32px, 4vw, 46px); font-weight: 700; line-height: 1.1; }

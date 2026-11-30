@@ -57,4 +57,6 @@ npm run build
 npm run start
 ```
 
-The build statically prerenders all six content routes. The contact form currently validates required fields client-side and shows a success state; connect its submit handler to the project’s chosen email/API provider before accepting production submissions.
+The build statically prerenders the content routes. The contact form uses `@formspree/react` with form ID `xnpdkbvr`. Set and verify the client's destination email for this form in the Formspree dashboard; no additional environment variables are required.
+
+The visitor's email is included as the reply-to address. Formspree's current free plan allows 50 submissions per month; check its pricing page for current limits.

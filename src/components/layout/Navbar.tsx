@@ -33,7 +33,7 @@ export default function Navbar() {
     <header className="site-header absolute left-0 right-0 top-0 z-50 min-h-[88px] bg-white">
       <div className="navbar-inner mx-auto flex h-full w-[calc(100%-40px)] max-w-[1166px] items-center justify-between gap-8">
         <Link href="/" aria-label="Pro MEP Solution home" className="shrink-0">
-          <Image src="/images/pro-mep-logo.png" alt="Pro MEP Solution" width={1024} height={667} className="site-logo" priority />
+          <Image src="/images/pro-mep-logo.png" alt="Pro MEP Solution" width={1024} height={667} sizes="(max-width: 767px) 114px, 126px" className="site-logo" priority />
         </Link>
         <nav className="hidden h-full items-center gap-[24px] xl:flex" aria-label="Main navigation">
           {navItems.map((item) => item.children ? (

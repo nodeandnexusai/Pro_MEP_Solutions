@@ -70,6 +70,7 @@ export default function Footer() {
               alt="Pro MEP Solution"
               width={1024}
               height={667}
+              sizes="178px"
               className="footer-logo"
             />
           </Link>
