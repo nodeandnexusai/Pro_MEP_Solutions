@@ -19,6 +19,25 @@ export function ProfileLinks() {
       <a className="whatsapp-float" href="https://wa.me/14029010788" aria-label="WhatsApp">
         <Image src="/images/whatsapp-icon.png" alt="" width={169} height={170} sizes="60px" />
       </a>
+      <a className="faq-float" href="/faqs" aria-label="Frequently asked questions" title="FAQs">
+        <svg viewBox="0 0 60 60" aria-hidden="true" focusable="false">
+          <circle cx="30" cy="30" r="30" fill="#e1ab4e" />
+          <path
+            d="M17 20.5a4.5 4.5 0 0 1 4.5-4.5h17a4.5 4.5 0 0 1 4.5 4.5v13a4.5 4.5 0 0 1-4.5 4.5H29l-8 6v-6a4.5 4.5 0 0 1-4-4.5Z"
+            fill="none"
+            stroke="#17283c"
+            strokeLinejoin="round"
+            strokeWidth="2.5"
+          />
+          <path
+            d="M27.3 25.2a3.3 3.3 0 1 1 5.7 2.2c-1.6 1.7-3 2-3 4.1m0 4h.1"
+            fill="none"
+            stroke="#17283c"
+            strokeLinecap="round"
+            strokeWidth="2.8"
+          />
+        </svg>
+      </a>
       <ChatWidget />
     </>
   );

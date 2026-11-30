@@ -46,11 +46,15 @@ address, a, p { overflow-wrap: anywhere; }
 .social-float > a { display: flex; height: 60px; width: 60px; flex: 0 0 60px; align-items: center; justify-content: center; overflow: hidden; border-radius: 999px; background: #fff; box-shadow: 0 3px 12px rgba(23,40,60,.2); transition: transform .2s ease; }
 .whatsapp-float { background: #20cf69 !important; }
 .whatsapp-float img { height: 100%; width: 100%; border-radius: 50%; object-fit: cover; }
+.social-float .faq-float { background: #e1ab4e; }
+.faq-float svg { display: block; height: 100%; width: 100%; }
 .social-float > a:hover, .social-float > a:focus-visible { transform: scale(1.08); }
 .social-float > a > img { height: 100%; width: 100%; object-fit: cover; }
 .footer-social-links { position: relative; z-index: 10; display: flex; justify-content: center; gap: 8px; margin-bottom: 20px; padding: 10px 16px 0; }
 .footer-social-links > a { display: flex; height: 44px; width: 44px; flex: 0 0 44px; align-items: center; justify-content: center; overflow: hidden; border-radius: 50%; background: #fff; box-shadow: 0 3px 12px rgba(23,40,60,.2); }
 .footer-social-links > a > img { height: 100%; width: 100%; object-fit: cover; }
+.footer-social-links .faq-float { background: #e1ab4e; }
+.footer-social-links .faq-float svg { display: block; height: 100%; width: 100%; }
 .footer-social-links .chat-float { display: flex; height: 44px; width: 44px; flex: 0 0 44px; align-items: center; justify-content: center; overflow: hidden; padding: 0; border: 0; border-radius: 50%; background: #fff; cursor: pointer; }
 .social-float .chat-float { display: flex; height: 60px; width: 60px; flex: 0 0 60px; align-items: center; justify-content: center; overflow: hidden; padding: 0; border: 0; border-radius: 50%; background: #fff; cursor: pointer; }
 .chat-float svg { display: block; height: 100%; width: 100%; }
