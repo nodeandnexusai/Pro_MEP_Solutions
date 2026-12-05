@@ -1,11 +1,13 @@
 import PageHero from "@/components/layout/PageHero";
 import CTA from "@/components/sections/CTA";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata = {
+export const metadata = createPageMetadata({
   title: "MEP Design",
   description:
     "Comprehensive mechanical, electrical, and plumbing design services for residential, commercial, and industrial projects.",
-};
+  path: "/services/mep-design",
+});
 
 const services = [
   {

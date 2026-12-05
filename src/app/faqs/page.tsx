@@ -1,52 +1,49 @@
 import Link from "next/link";
 import PageHero from "@/components/layout/PageHero";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata = {
+export const metadata = createPageMetadata({
   title: "FAQs",
   description:
     "Find answers about Pro MEP Solution's MEP design, construction cost estimation, quantity takeoffs, and CAD drafting services.",
-};
+  path: "/faqs",
+});
 
 const faqs = [
   {
-    question: "What services does Pro MEP Solution provide?",
+    question: "What do you need to start the MEP design?",
     answer:
-      "We provide MEP design, construction cost estimation, quantity takeoffs, and CAD drafting support. The exact deliverables depend on the project scope.",
+      "We need architectural plans in PDF or DWG format, the project scope, and any applicable local code or permit requirements.",
   },
   {
-    question: "Who can work with your team?",
+    question: "What does your MEP service include?",
     answer:
-      "Our services support contractors, architects, developers, engineering consultants, and other construction professionals.",
+      "Our MEP service can include mechanical, electrical, and plumbing layouts, calculations, and typical installation details, depending on the project scope.",
   },
   {
-    question: "What information should I send to request a quote?",
+    question: "Can you work with PDF files or sketches if I don't have CAD drawings?",
     answer:
-      "Share the project type, location, available drawings or plans, specifications, required services, and your target deadline. If some details are not ready, send what you have and we can discuss the scope.",
+      "Yes. We can work from PDF drawings, sketches, images, or existing CAD files and develop the required MEP plans based on the information provided.",
   },
   {
-    question: "Do you support both residential and commercial projects?",
+    question: "Do you provide PE stamping and a valid professional license seal?",
     answer:
-      "Yes. We support residential and commercial projects. Contact us with your project details so we can confirm the services and deliverables needed.",
+      "Where required and available for the project, PE stamping can be coordinated through a qualified Professional Engineer licensed in the applicable U.S. state. The engineer's license number, seal, and signature are included where required and agreed for permit submission.",
   },
   {
-    question: "What is included in a quantity takeoff or cost estimate?",
+    question: "Can you design MEP plans according to local building codes?",
     answer:
-      "Depending on the agreed scope and available documents, deliverables may include organized quantities, material takeoffs, BOQs, and cost estimates.",
+      "Yes. We prepare designs based on the applicable project requirements and the local codes, standards, and permit requirements provided for the project.",
   },
   {
-    question: "How long does a project take?",
+    question: "What file formats will I receive?",
     answer:
-      "Turnaround depends on project size, complexity, drawing quality, and requested services. We confirm an estimated schedule after reviewing the project scope.",
+      "Depending on the agreed package, we can provide professional PDF drawings and editable CAD/DWG files for coordination, review, and permit submission.",
   },
   {
-    question: "Can you work with existing CAD drawings?",
+    question: "Do you provide permit-ready MEP drawings?",
     answer:
-      "Share the existing drawings and explain what updates or drafting support you need. We will review the files and confirm the appropriate scope before starting.",
-  },
-  {
-    question: "How do I get started?",
-    answer:
-      "Use the contact form to tell us about your project. Include the service you need and any deadlines, and our team will follow up to discuss next steps.",
+      "We can prepare professional MEP drawings for permit submission and construction based on the agreed scope and applicable local requirements. Permit approval is determined by the authority having jurisdiction.",
   },
 ];
 

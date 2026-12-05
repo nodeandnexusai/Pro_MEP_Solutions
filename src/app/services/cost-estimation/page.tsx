@@ -1,11 +1,13 @@
 import PageHero from "@/components/layout/PageHero";
 import CTA from "@/components/sections/CTA";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata = {
+export const metadata = createPageMetadata({
   title: "Cost Estimation",
   description:
     "Construction cost estimation and quantity takeoff services for contractors, builders, and developers.",
-};
+  path: "/services/cost-estimation",
+});
 
 const services = [
   "Electrical quantity takeoffs and cost estimates.",

@@ -1,11 +1,13 @@
 import PageHero from "@/components/layout/PageHero";
 import CTA from "@/components/sections/CTA";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata = {
+export const metadata = createPageMetadata({
   title: "CAD Drafting Solution",
   description:
     "Professional CAD drafting and conversion services for accurate, organized, and editable CAD files.",
-};
+  path: "/services/cad-drafting",
+});
 
 const services = [
   "AutoCAD 2D drafting.",

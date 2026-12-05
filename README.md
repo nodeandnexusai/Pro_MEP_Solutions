@@ -30,13 +30,9 @@ npm install
 npm run dev
 ```
 
-Open `http://localhost:3000`. The routes are `/`, `/about`, `/services`, `/trades`, `/faqs`, and `/contact`.
+Open `http://localhost:3000`. The public routes are `/`, `/about-us`, `/services`, `/trades`, `/faqs`, `/contact`, and `/privacy-policy`.
 
-## Local admin control panel
-
-Run the dev server, then open `http://localhost:3000/admin`. Enter any 4+ character access code for this local preview panel. It stores announcement text, brand colors, and section visibility preferences in this browser's local storage.
-
-This is a local prototype, not production authentication. Before sharing an admin link with a client, connect the panel to Supabase Auth and a database so access is private across devices.
+The public sitemap and crawler rules are generated at `/sitemap.xml` and `/robots.txt`. Update `siteUrl` in `src/lib/site.ts` if the production domain changes.
 
 ## Migration roadmap for a fresh clone
 
@@ -57,6 +53,6 @@ npm run build
 npm run start
 ```
 
-The build statically prerenders the content routes. The contact form uses `@formspree/react` with form ID `xnpdkbvr`. Set and verify the client's destination email for this form in the Formspree dashboard; no additional environment variables are required.
+The build statically prerenders the content routes. The contact form uses `@formspree/react` with form ID `xnpdkbvr`. Set and verify the client's destination email for this form in the Formspree dashboard; no additional environment variables are required. The Privacy Policy page explains the contact form's data handling.
 
 The visitor's email is included as the reply-to address. Formspree's current free plan allows 50 submissions per month; check its pricing page for current limits.

@@ -1,6 +1,7 @@
 import Image from "next/image";
 import PageHero from "@/components/layout/PageHero";
 import CTA from "@/components/sections/CTA";
+import { createPageMetadata } from "@/lib/seo";
 
 const sampleWorkSections = [
   {
@@ -50,7 +51,12 @@ const sampleWorkSections = [
   },
 ];
 
-export const metadata = { title: "Sample Work" };
+export const metadata = createPageMetadata({
+  title: "MEP Design & Construction Estimating Sample Work",
+  description:
+    "View commercial and residential MEP design drawings, construction quantity takeoffs, and cost estimation sample work.",
+  path: "/trades",
+});
 
 export default function Trades() {
   return (

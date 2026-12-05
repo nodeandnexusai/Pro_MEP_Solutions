@@ -53,11 +53,12 @@ function ServiceColumn({
 
 const quickLinks = [
   ["⌂", "Home", "/"],
-  ["ⓘ", "About Us", "/about"],
+  ["ⓘ", "About Us", "/about-us"],
   ["⚙", "Services", "/services"],
   ["▰", "Our Projects", "/trades"],
   ["?", "FAQs", "/faqs"],
   ["✉", "Contact Us", "/contact"],
+  ["▤", "Privacy Policy", "/privacy-policy"],
 ];
 
 export default function Footer() {

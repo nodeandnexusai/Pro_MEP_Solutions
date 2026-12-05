@@ -8,7 +8,7 @@ import { navItems } from "@/lib/site";
 
 const serviceHref = (child: string) =>
   child === "Our Services"
-    ? "/our-trades"
+    ? "/services"
     : child === "MEP Design"
     ? "/services/mep-design"
     : child === "Cost Estimation"
@@ -25,7 +25,7 @@ export default function Navbar() {
     if (href === "/") return pathname === "/";
     if (href === "/about-us") return pathname === "/about" || pathname === "/about-us";
     if (href === "/our-trades") return pathname === "/trades" || pathname === "/our-trades";
-    if (href === "/contact-us") return pathname === "/contact" || pathname === "/contact-us";
+    if (href === "/contact") return pathname === "/contact" || pathname === "/contact-us";
     if (href === "/services") return pathname.startsWith(href) || pathname === "/our-trades";
     return pathname.startsWith(href);
   };

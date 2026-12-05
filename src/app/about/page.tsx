@@ -1,11 +1,13 @@
 import Link from "next/link";
 import PageHero from "@/components/layout/PageHero";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata = {
+export const metadata = createPageMetadata({
   title: "About Us",
   description:
     "Learn about Pro MEP Solution, a professional engineering and drafting service provider specializing in MEP design, cost estimation, quantity takeoffs, and CAD drafting.",
-};
+  path: "/about-us",
+});
 
 export default function About() {
   return (
