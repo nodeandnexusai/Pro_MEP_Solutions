@@ -80,8 +80,9 @@ address, a, p { overflow-wrap: anywhere; }
 .social-float { position: fixed; right: 35px; bottom: 16px; z-index: 20; display: flex; flex-direction: column; align-items: center; gap: 10px; }
 .social-float.footer-visible { visibility: hidden; pointer-events: none; }
 .social-float > a { display: flex; height: 60px; width: 60px; flex: 0 0 60px; align-items: center; justify-content: center; overflow: hidden; border-radius: 999px; background: #fff; box-shadow: 0 3px 12px rgba(23,40,60,.2); transition: transform .2s ease; }
-.whatsapp-float { background: #20cf69 !important; }
-.whatsapp-float img { height: 100%; width: 100%; border-radius: 50%; object-fit: cover; }
+.social-float > .whatsapp-float { border-radius: 15px; }
+.whatsapp-float { background: #fff !important; }
+.whatsapp-float img { height: 100%; width: 100%; border-radius: 15px; object-fit: contain; }
 .social-float .faq-float { background: #e1ab4e; }
 .faq-float svg { display: block; height: 100%; width: 100%; }
 .social-float > a:hover, .social-float > a:focus-visible { transform: scale(1.08); }
