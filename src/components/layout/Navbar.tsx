@@ -4,7 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { navItems } from "@/lib/site";
+import { contactPhone, contactPhoneDisplay, navItems } from "@/lib/site";
 
 const serviceHref = (child: string) =>
   child === "Our Services"
@@ -49,7 +49,7 @@ export default function Navbar() {
           <Link href="/contact-us" className="ml-[-2px] flex h-[42px] w-[120px] items-center justify-center bg-brand-burgundy font-poppins text-[12px] font-bold text-white transition hover:bg-[#7b1a1e]">GET A QUOTE</Link>
         </nav>
         <div className="flex items-center gap-5 xl:hidden">
-          <a href="tel:+18888590222" className="hidden text-right text-[10px] font-semibold leading-4 text-brand-ink sm:block">TOLL FREE<br /><span className="text-brand-burgundy">1-888-859-0222</span></a>
+          <a href={`tel:${contactPhone}`} className="hidden text-right text-[10px] font-semibold leading-4 text-brand-ink sm:block">CALL US<br /><span className="text-brand-burgundy">{contactPhoneDisplay}</span></a>
           <button className="text-2xl" onClick={() => setOpen(!open)} aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open}>{open ? "×" : "☰"}</button>
         </div>
       </div>
@@ -61,7 +61,7 @@ export default function Navbar() {
               {servicesOpen && <div className="mobile-nav-children">{item.children.map((child) => <Link key={child} href={serviceHref(child)} onClick={() => setOpen(false)}>{child}</Link>)}</div>}
             </div>
           ) : <Link key={item.label} href={item.href} onClick={() => setOpen(false)} className="mobile-nav-link">{item.label}</Link>)}
-          <div className="mobile-nav-actions"><a href="tel:+18888590222">CALL NOW</a><Link href="/contact-us" onClick={() => setOpen(false)}>GET A QUOTE</Link></div>
+          <div className="mobile-nav-actions"><a href={`tel:${contactPhone}`}>CALL NOW</a><Link href="/contact-us" onClick={() => setOpen(false)}>GET A QUOTE</Link></div>
         </nav>
       </div>}
     </header>

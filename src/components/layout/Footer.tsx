@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ProfileLinks } from "@/components/layout/FloatingProfiles";
+import { contactPhone, contactPhoneDisplay } from "@/lib/site";
 
 const contractorLinks = [
   ["Commercial MEP Design & Estimating", "/services"],
@@ -82,7 +83,7 @@ export default function Footer() {
           <div className="footer-contact-links">
             <a href="mailto:info@promepsolution.com"><span className="footer-contact-icon" aria-hidden="true">✉</span>info@promepsolution.com</a>
             <p><span className="footer-contact-icon" aria-hidden="true">⌖</span><span className="footer-address">80 Broad Street, 5th Floor<br />New York, NY 10004</span></p>
-            <a href="tel:+17185543366"><span className="footer-contact-icon" aria-hidden="true">☎</span>(718) 554-3366</a>
+            <a href={`tel:${contactPhone}`}><span className="footer-contact-icon" aria-hidden="true">☎</span>{contactPhoneDisplay}</a>
           </div>
         </div>
 

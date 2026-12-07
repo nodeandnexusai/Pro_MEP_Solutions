@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import ChatWidget from "@/components/ui/ChatWidget";
+import { whatsappPhone } from "@/lib/site";
 import { useEffect, useState } from "react";
 
 export function ProfileLinks() {
@@ -16,7 +17,7 @@ export function ProfileLinks() {
       <a href="https://www.upwork.com/freelancers/harishamidbutt?mp_source=share" target="_blank" rel="noreferrer" aria-label="Upwork profile">
         <Image src="/images/upwork-logo.png" alt="" width={666} height={666} sizes="60px" />
       </a>
-      <a className="whatsapp-float" href="https://wa.me/14029010788" aria-label="WhatsApp">
+      <a className="whatsapp-float" href={`https://wa.me/${whatsappPhone}`} aria-label="WhatsApp">
         <Image src="/images/whatsapp-icon.png" alt="" width={169} height={170} sizes="60px" />
       </a>
       <a className="faq-float" href="/faqs" aria-label="Frequently asked questions" title="FAQs">

@@ -3,6 +3,7 @@
 import { useRef, useState } from "react";
 import { useForm, ValidationError } from "@formspree/react";
 import PageHero from "@/components/layout/PageHero";
+import { contactPhone, contactPhoneDisplay } from "@/lib/site";
 
 export default function ContactForm() {
   const [state, handleSubmit, reset] = useForm("xnpdkbvr");
@@ -29,8 +30,8 @@ export default function ContactForm() {
             Tell us a little about your project and an estimator will get back to you shortly.
           </p>
           <div className="mt-10 space-y-5 text-sm">
-            <a className="block" href="tel:+17185543366">
-              <strong className="block text-brand-burgundy">Call us</strong>(718) 554-3366
+            <a className="block" href={`tel:${contactPhone}`}>
+              <strong className="block text-brand-burgundy">Call us</strong>{contactPhoneDisplay}
             </a>
             <a className="block" href="mailto:info@promepsolution.com">
               <strong className="block text-brand-burgundy">Email us</strong>info@promepsolution.com

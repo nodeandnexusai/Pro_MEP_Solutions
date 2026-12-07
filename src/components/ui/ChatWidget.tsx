@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { FormEvent, useState } from "react";
+import { whatsappPhone } from "@/lib/site";
 
 type ChatMessage = { from: "assistant" | "user"; text: string };
 
@@ -72,7 +73,7 @@ export default function ChatWidget() {
             <input id="chat-message" value={message} onChange={(event) => setMessage(event.target.value)} placeholder="Write your message..." autoComplete="off" />
             <button type="submit">Send</button>
           </form>
-          <a className="chat-whatsapp-link" href="https://wa.me/14029010788?text=Hello%20Pro%20MEP%20Solution%2C%20I%20need%20help%20with%20a%20project." target="_blank" rel="noreferrer">Continue on WhatsApp</a>
+          <a className="chat-whatsapp-link" href={`https://wa.me/${whatsappPhone}?text=Hello%20Pro%20MEP%20Solution%2C%20I%20need%20help%20with%20a%20project.`} target="_blank" rel="noreferrer">Continue on WhatsApp</a>
         </section>
       )}
       <button type="button" className="chat-float" onClick={() => setOpen(!open)} aria-label={open ? "Close Pro MEP Assistant" : "Open Pro MEP Assistant"} aria-expanded={open}>

@@ -1,4 +1,7 @@
 export const siteUrl = "https://promepsolutions.com";
+export const contactPhone = "+923234619846";
+export const contactPhoneDisplay = "+92 323 4619846";
+export const whatsappPhone = "923234619846";
 
 export const navItems = [
   { label: "Home", href: "/" },
