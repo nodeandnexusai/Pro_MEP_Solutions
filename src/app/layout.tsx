@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   description:
     "Professional MEP design, construction cost estimation, quantity takeoffs, and CAD drafting services for contractors, architects, and developers.",
   verification: {
-    google: "QzsIW-4iT_nnpW4tKpkgbATV44o-y3591In_y5GrvH8",
+    google: "SaG9uy7ctCpQKdBtNy47cuVf_bmQkoN6aJFbNEopGqo",
   },
   alternates: { canonical: "/" },
   openGraph: {
